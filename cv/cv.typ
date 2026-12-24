@@ -37,16 +37,17 @@
   Chicago, IL · #link("mailto:binitagyawali000@gmail.com")[binitagyawali000\@gmail.com] ·
   #link("https://binitagyawali.com.np")[binitagyawali.com.np] ·
   #link("https://www.linkedin.com/in/binita-gyawali-1171ba163/")[LinkedIn] ·
+  #link("https://github.com/binni979")[GitHub] ·
   #link("https://binitaregmi.medium.com/")[Medium]
 ]
 
 = Experience
 
 #entry("Data Scientist", "Feb 2025 – Jan 2026", "Code for Nepal", place: "Remote")
-- Analyzed decades of enrollment data for 100,000+ engineering students in Nepal to uncover trends in discipline choices, gender representation, and provincial distribution.
-- Built a Tableau dashboard on quota shifts, student preferences, and demographic patterns, used by 30,000+ students and educators for career and policy planning.
-- Visualized key patterns using Python (pandas, seaborn), enabling data-driven recommendations for academic institutions and government policymakers.
-- Developed an LLM-powered news bot that extracts news from the News API and answers users' queries.
+- Analyzed decades of enrollment data for 100,000+ engineering students in Nepal using Python (pandas, seaborn), uncovering trends in discipline choices, gender representation, and provincial distribution.
+- Built a Tableau dashboard on quota shifts, student preferences, and demographic patterns that can be used by tens of thousands of students and educators for career and policy planning.
+- Developed an LLM-powered news assistant with an agentic workflow that retrieves articles from the News API and answers users' questions.
+- Co-authoring a paper on women's admission to engineering at Pulchowk Campus, Nepal, using 13 years of admission records to study how gender representation varies by program; planned for submission to the Women in Higher Education (WIHE) Conference 2027.
 
 #entry("Graduate Research Assistant", "Aug 2022 – Dec 2024", "NASA IMPACT, University of Alabama in Huntsville", place: "Huntsville, AL")
 - Analyzed spatial relationships between heatwave occurrences and land cover transformations using SQL and geospatial tools, showing how urban growth intensified regional heat exposure.
@@ -55,14 +56,6 @@
 - Cut time spent on data cleaning and preparation by more than 50% by integrating Python, pandas, and the Asana API.
 - Worked with a team of 10+ scientists and engineers to turn complex environmental datasets into interactive maps using Mapbox GL JS.
 - Designed parts of the STAC-Admin tool in React and fixed bugs in pyQuARC, a library that evaluates Earth observation metadata.
-
-#entry("Data Science Intern", "Apr 2021 – Jul 2021", "Open Knowledge Nepal", place: "Kathmandu, Nepal")
-- Published a COVID-19 data blog using WHO reports, viewed 100K+ times and cited by government bodies, think tanks, and research institutions.
-- Scraped and visualized COVID data with Python (pandas, plotly), highlighting trends in cases, testing, and vaccination.
-
-#entry("Data Engineer (Intern)", "May 2021 – Aug 2021", "Fusemachines", place: "Kathmandu, Nepal")
-- Designed and developed a MongoDB database schema for an e-commerce system.
-- Built an API for a library management system using Flask.
 
 #entry("Data Analyst", "Sep 2019 – Dec 2020", "Genese Cloud Academy", place: "Butwal, Nepal")
 - Drove a 22% increase in course completion rates by analyzing engagement data from 7,500+ students across 25 partner institutions.
@@ -73,6 +66,7 @@
 = Education
 
 #entry("M.S. in Analytics", "Jan 2026 – Present", "Georgia Institute of Technology")
+- Courses: Introduction to Analytics Modeling, Computing for Data Analysis, Business Fundamentals for Analytics, Data Mining and Statistical Learning
 
 #entry("M.S. in Computer Science, Data Science concentration", "Aug 2022 – Dec 2024", "University of Alabama in Huntsville", place: "Huntsville, AL")
 - GPA: 3.6
@@ -83,16 +77,24 @@
 
 = Skills
 
-*Data Science:* Python, SQL, R, Spark, pandas, NumPy, SciPy, scikit-learn, XGBoost, PyTorch, Keras, spaCy, NLTK
+*Programming and Data Analysis:* Python (pandas, NumPy, SciPy), SQL, R, statistical modeling, data cleaning, reporting automation
 
-*Visualization:* Tableau, Power BI, Looker, Matplotlib, seaborn, Plotly, ggplot2, Bokeh, Altair, Mapbox GL JS
+*Machine Learning:* Predictive modeling, regression, classification, deep learning, NLP, scikit-learn, XGBoost, PyTorch, Keras, spaCy, NLTK
 
-*Other:* Git, Databricks, AWS, Azure, Docker, Kubernetes, Kafka, Jenkins, Flask, GraphQL, NoSQL, LaTeX
+*Generative AI:* LLM applications, agentic workflows, embeddings, semantic similarity
+
+*Visualization and BI:* Tableau, Power BI, Looker, dashboard design, Matplotlib, seaborn, Plotly, ggplot2, Mapbox GL JS
+
+*Data Engineering and Cloud:* Spark, Databricks, Kafka, NoSQL, AWS, Azure, Docker, Kubernetes, Jenkins, Git, Flask, GraphQL
+
+*Healthcare:* US health insurance, medical billing and coding, risk adjustment, payment integrity (prepay and postpay)
 
 = Certifications
 
-#award([#link("https://courses.edx.org/certificates/7a87a317611f450190c8bf3f0fd7f0a7")[ISYE6501x: Introduction to Analytics Modeling], edX], "Aug 2026")
-#award([#link("https://courses.edx.org/certificates/8c84130bc3f24fec90a36cb9e12a98b9")[CSE6040x: Computing for Data Analysis], edX], "Apr 2026")
+#award([Certified Health Data Analyst (CHDA), AHIMA], "")
+#award([Certified Professional Coder (CPC), AAPC], "")
+#award([Certified Risk Adjustment Coder (CRC), AAPC], "")
+#award([Academy for Healthcare Management (AHM), AHIP], "")
 
 = Honors and Awards
 
@@ -105,3 +107,6 @@
 
 #entry("Vice President", "Nov 2018 – Sep 2019", "CSIT Association of Nepal, Rupandehi")
 - Connected Province 5 CSIT students with academia and industry, and ran events including a Girls in ICT hackathon.
+
+#entry("Co-founder", "2016", "Butwal Coder Girls", place: "Butwal, Nepal")
+- Co-founded a non-profit that encourages girls to learn to code.

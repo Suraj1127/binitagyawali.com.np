@@ -8,7 +8,7 @@ project:
 website:
   title: "Binita Gyawali"
   site-url: https://binitagyawali.com.np
-  description: "Data science, machine learning and data stories."
+  description: "Data scientist working on analytics, machine learning, LLM applications and healthcare data."
   favicon: images/favicon.svg
   image: images/profile.jpg
   open-graph: true
@@ -17,22 +17,20 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - href: blog.qmd
-        text: Blog
       - href: publications.qmd
         text: Publications
       - href: cv.qmd
         text: CV
     right:
+      - icon: github
+        href: https://github.com/binni979
+        aria-label: GitHub
       - icon: linkedin
         href: https://www.linkedin.com/in/binita-gyawali-1171ba163/
         aria-label: LinkedIn
       - icon: medium
         href: https://binitaregmi.medium.com/
         aria-label: Medium
-      - icon: rss
-        href: blog.xml
-        aria-label: RSS feed
   page-footer:
     left: "© 2026 Binita Gyawali"
 

@@ -6,8 +6,10 @@ Binita Gyawali's personal site, built with [Quarto](https://quarto.org) and publ
 
 **Write a new post**
 
-1. Copy a folder in `posts/`, rename it like `2027-01-15-my-topic`.
-2. Edit `index.qmd` inside it: title, date, description, categories, and `image:` (the picture shown on the Blog grid; put the image file in the same folder). Then write in Markdown. Math works with `$...$` and `$$...$$`. Python code blocks run when the site is built.
+The blog is hidden until there is a first post. To turn it on, rename `_blog.qmd` to `blog.qmd` and add it to the navbar in `_quarto.yml`.
+
+1. Make a folder in `posts/` named like `2027-01-15-my-topic`.
+2. Create `index.qmd` inside it with: title, date, description, categories, and `image:` (the picture shown on the Blog grid; put the image file in the same folder). Then write in Markdown. Math works with `$...$` and `$$...$$`. Python code blocks run when the site is built.
 3. Preview locally: `quarto preview` (opens in your browser, reloads as you save).
 4. Publish: `git add . && git commit -m "New post" && git push`. The site updates in about 2 minutes.
 
@@ -25,7 +27,7 @@ Categories are free text, for example `Mathematics`, `Statistics`, `Data Science
 |---|---|
 | `_quarto.yml` | Site settings: title, menu, links, theme |
 | `index.qmd` | Home / About page |
-| `blog.qmd` | Blog listing with categories and search |
+| `_blog.qmd` | Blog listing, hidden for now (files starting with `_` aren't published) |
 | `cv.qmd` | CV page (shows the PDF) |
 | `cv/cv.typ` | CV source |
 | `files/cv.pdf` | CV as a PDF, built from `cv/cv.typ` |
