@@ -1,0 +1,51 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - CNAME
+    - files/
+
+website:
+  title: "Binita Gyawali"
+  site-url: https://binitagyawali.com.np
+  description: "Data science, machine learning and data stories."
+  favicon: images/favicon.svg
+  image: images/profile.jpg
+  open-graph: true
+  twitter-card: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: blog.qmd
+        text: Blog
+      - href: publications.qmd
+        text: Publications
+      - href: cv.qmd
+        text: CV
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/binita-gyawali-1171ba163/
+        aria-label: LinkedIn
+      - icon: medium
+        href: https://binitaregmi.medium.com/
+        aria-label: Medium
+      - icon: rss
+        href: blog.xml
+        aria-label: RSS feed
+  page-footer:
+    left: "© 2026 Binita Gyawali"
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    css: styles.css
+    toc: true
+    code-copy: true
+    code-overflow: wrap
+    html-math-method: katex
+
+execute:
+  freeze: auto

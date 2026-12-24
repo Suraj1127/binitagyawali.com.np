@@ -1,0 +1,13 @@
+---
+title: "Publications"
+toc: false
+---
+
+### 2024
+
+- **Gyawali, B.** (2024). *A Comparative Study of Methods for Modeling Python Source Code Semantic Similarity.* MS thesis, The University of Alabama in Huntsville. [[Thesis]](https://louis.uah.edu/uah-theses/724)
+
+### 2021
+
+- **Gyawali, B.** (2021). How the charts tell us about COVID situation in Nepal: A brief data analysis from WHO Nepal's weekly report. *Open Knowledge Nepal.* [[Article]](https://oknp.org/blogs/how-the-charts-tell-us-about-covid-situation-in-nepal-a-brief-data-analysis-from-who-nepals-weekly-report)
+- **Gyawali, B.** (2021). Building Spam Classification Using The Naive Bayes Algorithm. *HackerNoon.* [[Article]](https://hackernoon.com/building-spam-classification-using-the-naive-bayes-algorithm-hi2c35eg)

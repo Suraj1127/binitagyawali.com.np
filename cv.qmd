@@ -1,0 +1,16 @@
+---
+title: "Curriculum Vitae"
+toc: false
+page-layout: full
+aliases:
+  - /resume
+---
+
+<!-- The CV itself is cv/cv.typ. See the README for how to rebuild files/cv.pdf. -->
+
+```{=html}
+<p><a class="btn btn-outline-primary btn-sm" href="files/cv.pdf" download="Binita_Gyawali_CV.pdf"><i class="bi bi-download"></i> Download PDF</a></p>
+<object class="cv-pdf" data="files/cv.pdf#view=FitH" type="application/pdf" aria-label="Binita Gyawali's CV (PDF)">
+  <p>Your browser can't show the PDF here. <a href="files/cv.pdf">Open the CV</a> instead.</p>
+</object>
+```

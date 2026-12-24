@@ -1,0 +1,44 @@
+---
+title: "Binita Gyawali"
+subtitle: "Data Scientist · Chicago, IL"
+image: images/profile.jpg
+about:
+  template: jolla
+  image-shape: round
+  image-width: 12em
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/binita-gyawali-1171ba163/
+    - icon: medium
+      text: Medium
+      href: https://binitaregmi.medium.com/
+    - icon: envelope
+      text: Email
+      href: mailto:binitagyawali000@gmail.com
+listing:
+  id: recent-posts
+  contents: posts
+  sort: "date desc"
+  type: table
+  max-items: 5
+  fields: [date, title]
+  sort-ui: false
+  filter-ui: false
+  date-format: "MMM D, YYYY"
+---
+
+I am a data scientist and a graduate student in the MS in Analytics program at Georgia Tech, which I started in January 2026. Before that, I was a data scientist at Code for Nepal, where I analyzed decades of engineering enrollment data and built a dashboard that students and educators use to explore it.
+
+I earned my MS in Computer Science, with a concentration in data science, from the University of Alabama in Huntsville (UAH). Advised by Dr. Tathagata Mukherjee, I wrote my thesis on [methods for modeling the semantic similarity of Python source code](https://louis.uah.edu/uah-theses/724). While at UAH, I was a graduate research assistant with NASA IMPACT, working on air quality prediction, geospatial analysis, interactive maps, and data tooling.
+
+I am from Nepal, where I earned my bachelor's degree in Computer Science and Information Technology from Tribhuvan University. I worked there as a data analyst at Genese Cloud Academy, and interned at Open Knowledge Nepal and Fusemachines.
+
+I care about bringing more women into technology. I co-founded Butwal Coder Girls to encourage girls to code, and later served as a regional lead for Girls in Tech Nepal.
+
+## Recent posts
+
+::: {#recent-posts}
+:::
+
+[All posts →](blog.qmd)
