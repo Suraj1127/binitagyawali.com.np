@@ -95,6 +95,7 @@
 #award([Certified Professional Coder (CPC), AAPC], "")
 #award([Certified Risk Adjustment Coder (CRC), AAPC], "")
 #award([Academy for Healthcare Management (AHM), AHIP], "")
+#award([#link("https://www.credly.com/badges/feea4706-72b1-4556-b9e0-d507d58925c1")[SAS Certified Specialist: Base Programming Using SAS 9.4], SAS], "Oct 2025")
 
 = Honors and Awards
 

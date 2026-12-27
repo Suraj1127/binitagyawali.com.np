@@ -21,7 +21,7 @@ about:
       href: mailto:binitagyawali000@gmail.com
 ---
 
-I am a data scientist with expertise in building data products, from analytical dashboards and reporting to solutions powered by machine learning. I also build LLM applications and agentic workflows. At Code for Nepal, for example, I developed a news assistant that gathers articles and answers questions about them.
+I am a data scientist with expertise in building data products, from analytical dashboards and reporting to solutions powered by machine learning. I also build LLM applications and agentic workflows. At Code for Nepal, for example, I developed a news assistant that gathers articles and answers questions about them. I am also a [SAS Certified Specialist](https://www.credly.com/badges/feea4706-72b1-4556-b9e0-d507d58925c1) in Base Programming Using SAS 9.4.
 
 I bring domain knowledge of US health insurance, with a deep understanding of how medical billing works, the payment integrity problems insurers commonly face, and how to prevent them in both prepay and postpay. I hold the AHM (AHIP), CPC and CRC (AAPC), and CHDA (AHIMA) certifications.
 
