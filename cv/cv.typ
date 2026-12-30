@@ -13,7 +13,7 @@
 #set par(leading: 0.53em, spacing: 0.65em)
 #set list(indent: 0.6em, body-indent: 0.5em, spacing: 0.56em)
 #show link: set text(fill: rgb("#1f4e79"))
-#show heading.where(level: 1): it => block(above: 1.15em, below: 0.7em, sticky: true)[
+#show heading.where(level: 1): it => block(above: 1em, below: 0.65em, sticky: true)[
   #text(11.5pt, weight: "bold", smallcaps(it.body))
   #v(-0.75em)
   #line(length: 100%, stroke: 0.6pt)
@@ -101,6 +101,7 @@
 #award([Certified Professional Coder (CPC), AAPC], "")
 #award([Certified Risk Adjustment Coder (CRC), AAPC], "")
 #award([Academy for Healthcare Management (AHM), AHIP], "")
+#award([#link("https://credentials.edx.org/credentials/7657eab3619a4af09b9030e1d89ee670/")[MicroMasters in Analytics: Essential Tools and Methods], Georgia Tech (edX)], "Oct 2026")
 #award([#link("https://www.credly.com/badges/feea4706-72b1-4556-b9e0-d507d58925c1")[SAS Certified Specialist: Base Programming Using SAS 9.4], SAS], "Oct 2025")
 
 = Honors and Awards
