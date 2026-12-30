@@ -1,0 +1,6 @@
+# One entry per project. Cards appear in this order and link to `path`.
+- title: "Coordination of Benefits Pipeline"
+  path: https://github.com/binni979/coordination-of-benefits
+  image: images/projects/coordination-of-benefits.png
+  description: "Checks health insurance claims against six coordination of benefits rules and flags the ones where the policies paid in the wrong order. Uses synthetic data."
+  categories: ["Healthcare", "Databricks", "SQL", "Python"]

@@ -1,16 +1,14 @@
 ---
 title: "Projects"
+listing:
+  contents: projects.yml
+  type: grid
+  grid-columns: 3
+  fields: [image, title, description, categories]
+  categories: true
+  sort-ui: false
+  filter-ui: false
+page-layout: full
+title-block-banner: true
 toc: false
 ---
-
-### Health Insurance Coordination of Benefits Pipeline
-
-When a person is covered by more than one health insurance policy, coordination of benefits (COB) rules decide which policy pays first. This Databricks pipeline checks paid claims against six of those rules and flags the ones where the policies paid in the wrong order.
-
-- **Rules covered:** subscriber vs. dependent coverage, the birthday rule for children, separated or divorced parents, active vs. retiree or inactive coverage, COBRA continuation coverage, and the longer vs. shorter coverage tie-breaker.
-- **How it runs:** a Lakeflow job finds members with multiple policies, runs the six rules in parallel, and combines the flagged claims into one final table.
-- **Data:** entirely synthetic, with 1,020 members, 720 policies, and 360 claims. The rules are simplified for learning and are not production guidance.
-
-*Databricks · Unity Catalog · Delta tables · SQL · Python*
-
-[View on GitHub →](https://github.com/binni979/coordination-of-benefits)
