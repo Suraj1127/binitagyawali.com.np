@@ -4,16 +4,16 @@
 #set document(title: "Binita Gyawali - CV", author: "Binita Gyawali")
 #set page(
   paper: "us-letter",
-  margin: (x: 0.75in, y: 0.65in),
+  margin: (x: 0.75in, y: 0.55in),
   footer: context align(center, text(8.5pt, fill: luma(100))[
     Binita Gyawali · #counter(page).display("1 / 1", both: true)
   ]),
 )
 #set text(font: "New Computer Modern", size: 10.5pt, lang: "en")
-#set par(leading: 0.56em, spacing: 0.7em)
+#set par(leading: 0.53em, spacing: 0.65em)
 #set list(indent: 0.6em, body-indent: 0.5em, spacing: 0.56em)
 #show link: set text(fill: rgb("#1f4e79"))
-#show heading.where(level: 1): it => block(above: 1.15em, below: 0.7em, sticky: true)[
+#show heading.where(level: 1): it => block(above: 1em, below: 0.65em, sticky: true)[
   #text(11.5pt, weight: "bold", smallcaps(it.body))
   #v(-0.75em)
   #line(length: 100%, stroke: 0.6pt)
@@ -63,6 +63,12 @@
 - Boosted job placement efficiency by 30% with a logistic regression model identifying high-potential students with 87% accuracy.
 - Saved 40+ hours per month of manual reporting by automating performance analytics with Python and SQL.
 
+= Projects
+
+#entry("Coordination of Benefits Rules Engine", link("https://github.com/binni979/coordination-of-benefits")[GitHub], "Databricks, Spark SQL, Python")
+- Built a pipeline that checks synthetic health insurance claims against six coordination of benefits rules, including the birthday rule and COBRA, and flags those paid in the wrong order.
+- Automated it as a job that runs the rules in parallel and combines flagged claims in one Delta table.
+
 = Education
 
 #entry("M.S. in Analytics", "Jan 2026 – Present", "Georgia Institute of Technology")
@@ -95,6 +101,7 @@
 #award([Certified Professional Coder (CPC), AAPC], "")
 #award([Certified Risk Adjustment Coder (CRC), AAPC], "")
 #award([Academy for Healthcare Management (AHM), AHIP], "")
+#award([#link("https://credentials.edx.org/credentials/7657eab3619a4af09b9030e1d89ee670/")[MicroMasters in Analytics: Essential Tools and Methods], Georgia Tech (edX)], "Oct 2026")
 #award([#link("https://www.credly.com/badges/feea4706-72b1-4556-b9e0-d507d58925c1")[SAS Certified Specialist: Base Programming Using SAS 9.4], SAS], "Oct 2025")
 
 = Honors and Awards
