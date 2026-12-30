@@ -17,6 +17,8 @@ Categories are free text, for example `Mathematics`, `Statistics`, `Data Science
 
 **Update the CV**: edit `cv/cv.typ`, then run `quarto typst compile cv/cv.typ files/cv.pdf` and commit both files. Typst comes with Quarto, so there is nothing extra to install.
 
+**Add a project**: edit `projects.qmd`.
+
 **Add a publication**: edit `publications.qmd`.
 
 **Posts with heavy code**: run `quarto render` locally first and commit the `_freeze/` folder, so the build reuses your results instead of re-running the code. Posts with Python code also need Python set up in `.github/workflows/publish.yml`.
@@ -31,6 +33,7 @@ Categories are free text, for example `Mathematics`, `Statistics`, `Data Science
 | `cv.qmd` | CV page (shows the PDF) |
 | `cv/cv.typ` | CV source |
 | `files/cv.pdf` | CV as a PDF, built from `cv/cv.typ` |
+| `projects.qmd` | Projects |
 | `publications.qmd` | Publications |
 | `posts/` | One folder per post |
 | `styles.css` | Small style tweaks (optional) |
