@@ -13,3 +13,12 @@ div.quarto-about-jolla main p { text-align: justify; hyphens: auto; }
 .quarto-grid-item .card-img-top img, .quarto-grid-item img.thumbnail-image {
   width: 100%; height: auto !important; aspect-ratio: 16 / 9; object-fit: contain; background: #fff;
 }
+
+/* Project cards: show a "GitHub" label with its icon on cards that link there */
+.quarto-grid-link[href*="github.com"] .card-body { display: flex; flex-direction: column; }
+.quarto-grid-link[href*="github.com"] .card-body::after {
+  content: "\f3ed\00a0\00a0 View on GitHub \2192";
+  font-family: var(--bs-body-font-family), "bootstrap-icons";
+  font-weight: 600; margin-top: auto; padding-top: 0.75rem; color: var(--bs-link-color, #18bc9c);
+}
+.quarto-grid-link[href*="github.com"]:hover .card-body::after { text-decoration: underline; }
