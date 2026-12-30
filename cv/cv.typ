@@ -65,7 +65,7 @@
 
 = Education
 
-#entry("M.S. in Analytics", "Starting Jan 2027", "Georgia Institute of Technology")
+#entry("M.S. in Analytics", "Jan 2026 – Present", "Georgia Institute of Technology")
 - Courses: Introduction to Analytics Modeling, Computing for Data Analysis, Business Fundamentals for Analytics, Data Mining and Statistical Learning
 
 #entry("M.S. in Computer Science, Data Science concentration", "Aug 2022 – Dec 2024", "University of Alabama in Huntsville", place: "Huntsville, AL")
