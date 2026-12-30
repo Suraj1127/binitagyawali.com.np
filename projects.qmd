@@ -5,10 +5,20 @@ listing:
   type: grid
   grid-columns: 3
   fields: [image, title, description, categories]
-  categories: true
+  categories: false
   sort-ui: false
   filter-ui: false
 page-layout: full
-title-block-banner: true
 toc: false
 ---
+
+```{=html}
+<style>
+/* On wide screens the menu already highlights "Projects", so hide the heading there.
+   It stays on phones, where the menu is collapsed, and for screen readers. */
+@media (min-width: 992px) {
+  #title-block-header { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }
+  #quarto-document-content { padding-top: 1.5rem; }
+}
+</style>
+```
