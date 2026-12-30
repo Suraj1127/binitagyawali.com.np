@@ -47,7 +47,7 @@
 - Analyzed decades of enrollment data for 100,000+ engineering students in Nepal using Python (pandas, seaborn), uncovering trends in discipline choices, gender representation, and provincial distribution.
 - Built a Tableau dashboard on quota shifts, student preferences, and demographic patterns that can be used by tens of thousands of students and educators for career and policy planning.
 - Developed an LLM-powered news assistant with an agentic workflow that retrieves articles from the News API and answers users' questions.
-- Co-authoring a paper on women's admission to engineering at Pulchowk Campus, Nepal, using 13 years of admission records to study how gender representation varies by program; planned for submission to the Women in Higher Education (WIHE) Conference 2027.
+- Co-authoring a paper on women's admission to engineering at Pulchowk Campus, Nepal, using 13 years of admission records to study how gender representation varies by program; abstract submitted to the Women in Higher Education (WIHE) Conference 2027 and under review.
 
 #entry("Graduate Research Assistant", "Aug 2022 – Dec 2024", "NASA IMPACT, University of Alabama in Huntsville", place: "Huntsville, AL")
 - Analyzed spatial relationships between heatwave occurrences and land cover transformations using SQL and geospatial tools, showing how urban growth intensified regional heat exposure.
@@ -65,7 +65,7 @@
 
 = Education
 
-#entry("M.S. in Analytics", "Jan 2026 – Present", "Georgia Institute of Technology")
+#entry("M.S. in Analytics", "Starting Jan 2027", "Georgia Institute of Technology")
 - Courses: Introduction to Analytics Modeling, Computing for Data Analysis, Business Fundamentals for Analytics, Data Mining and Statistical Learning
 
 #entry("M.S. in Computer Science, Data Science concentration", "Aug 2022 – Dec 2024", "University of Alabama in Huntsville", place: "Huntsville, AL")
